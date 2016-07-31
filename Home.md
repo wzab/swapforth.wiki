@@ -28,3 +28,10 @@ The WB part of the controller shoud be organized as below:
     wb_ack_i      : in  std_logic
 
 The J1 part... (To be completed)
+
+
+# How to automatically start my application? #
+
+It is enough to define the "cold" word, which will be started instead of the interpreter loop.
+
+
